@@ -3,3 +3,14 @@ Este é um exemplo de um ficheiro de texto file1
 
 
 Fiz uma alteração dentro do ficheiro.
+
+Alteraçoesefetuadas no branch NovaFeature
+
+
+Outra alteraçao no branch NoavaFeature
+
+
+
+Alteraçao no branch MASTER
+
+
